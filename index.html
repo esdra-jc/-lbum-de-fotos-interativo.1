@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nosso Álbum</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx"></canvas>
+
+<!-- CAPA -->
+<div id="cover"><div class="frame">
+  <small data-k="cv_k">Um álbum de recordações</small>
+  <h1 data-k="cv_t">Nosso Álbum</h1>
+  <div class="slot" data-id="capa" style="aspect-ratio:4/5"></div>
+  <p data-k="cv_n">Nome &amp; Nome</p>
+  <em>Toque para abrir</em>
+</div></div>
+
+<!-- LIVRO -->
+<main id="book" hidden>
+  <section id="pages"></section>
+  <nav>
+    <button id="prev" aria-label="Anterior">‹</button>
+    <div class="prog"><span id="pg"></span><i><b id="bar"></b></i></div>
+    <button id="next" aria-label="Próxima">›</button>
+    <button id="toc" aria-label="Sumário">☰</button>
+    <button id="edit" aria-label="Editar">✎</button>
+  </nav>
+</main>
+
+<audio id="aud" preload="metadata" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>
